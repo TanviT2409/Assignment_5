@@ -1,0 +1,2 @@
+1. The task 1 has a dictionary named information in which the name and marks of 3 students is stored, the user inputs a name and if that name is available in the dictionary we will get the name and the marks of the student as an output. But if the name of the student is not avialable in the dictionary the output will be "Student not found".
+2. the second task is about slicing of lists. An initial list has numbers 1-10, it is then sliced from 1-5 and then also reversed.
